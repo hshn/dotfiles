@@ -17,6 +17,8 @@ LINKS=(
   .zshrc
   .aws/config
   .config/bat
+  .local/share/devbox/global/default/devbox.json
+  .local/share/devbox/global/default/devbox.lock
   .oh-my-zsh/custom/cliproxyapi.zsh
 )
 
